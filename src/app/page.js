@@ -1,8 +1,14 @@
+import React from 'react'
+import Header from '@/components/layout/Header'
+import 'tailwindcss/tailwind.css'
 
-export default function Home() {
+
+const Home = () => {
   return (
-    <div>
-      this is the test page
+    <div className='mx-4'>
+      <Header></Header>
     </div>
-  );
+  )
 }
+
+export default Home
